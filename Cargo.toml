@@ -1,0 +1,15 @@
+[package]
+name = "bnet-crypt-vm"
+repository = "https://github.com/5andr0/bnet-crypt-vm"
+version = "0.5.0"
+edition = "2024"
+publish = false
+description = "Bounded arithmetic VM for local session validation and login proofs"
+include = ["src/**", "assets/ownership.wvm", "README.md", "Cargo.toml"]
+
+[features]
+lab = []
+
+[dependencies]
+zeroize = "1.9"
+getrandom = "0.4"

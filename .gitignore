@@ -1,0 +1,7 @@
+/private/
+/target/
+/Cargo.lock
+*.key
+*.cookie
+cookie.bin
+*.tmp
